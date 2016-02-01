@@ -17,4 +17,4 @@ Di seguito le modifiche necessarie affinché nel server tutto funzioni come in l
 ### PM
 * Tutti i file .pm in My/ NON so se devono avere i permessi. Per sicurezza io li ho messi;
 * In My/Base.pm nella subroutines 'filena' il link al file menu.xml è da sostituire con il seguente: **../data/menu.xml**;
-* In My/Base.pm nella sub 'printHeadHtml' gli href di style e script vanno cambiati rispettivamente con: **../css/style.css** e **../js/script.js**.
+* In My/Base.pm nella sub 'printHeadHtml' gli href di style e script vanno cambiati rispettivamente con: **../css/style.css** e **../js/script.js** anche quello della shorticon in **../images/favicon.png**.
