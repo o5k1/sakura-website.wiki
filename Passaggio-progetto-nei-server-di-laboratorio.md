@@ -8,7 +8,7 @@ Per copiare i file collegarsi in ssh da terminale o tramite interfaccia grafica.
 Di seguito le modifiche necessarie affinché nel server tutto funzioni come in locale.
 
 ### HTML
-* Correggere link 'a' in ogni pagina html, i riferimento a menu.cgi e login.cgi in ogni pagina vanno cambiati con **cgi-bin/menu.cgi**;
+* Correggere link 'a' in ogni pagina html, i riferimento a menu.cgi e login.cgi in ogni pagina html vanno cambiati con **cgi-bin/menu.cgi** e **cgi-bin/login.cgi**;
 
 ### CGI
 * I file .cgi devono avere i permessi 755. Per farlo verificare con ls -l in cgi-bin che tutto abbia i permessi 'rwxr-xr-x' (anche le directory) altrimenti usare il comando chmod 755 *  (anche ricorsivo);
