@@ -13,7 +13,8 @@ Di seguito le modifiche necessarie affinché nel server tutto funzioni come in l
 ### CGI
 * I file .cgi devono avere i permessi 755. Per farlo verificare con ls -l in cgi-bin che tutto abbia i permessi 'rwxr-xr-x' (anche le directory) altrimenti usare il comando chmod 755 *  (anche ricorsivo);
 * Aggiornare il preambolo Perl in **#!/usr/bin/perl**;
-* Il file login.cgi deve indirizzare inde.html con **../index.html**;
+* Il file login.cgi deve indirizzare index.html con **../index.html**;
+* Il file login.cgi deve leggere il file admins.xml con questo path: **../data/admins.xml**;
 
 ### PM
 * Tutti i file .pm in My/ NON so se devono avere i permessi. Per sicurezza io li ho messi;
