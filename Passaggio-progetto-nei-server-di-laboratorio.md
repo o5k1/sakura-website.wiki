@@ -1,6 +1,8 @@
 ## Premessa
 Il sito internet (accessibile dalle reti studenti.math) è [tecnologie-web.studenti.math.unipd.it/tecweb/~ebicego/](http://www.tecnologie-web.studenti.math.unipd.it/tecweb/~ebicego/)
 
+** attualmente il server non è aggiornato **
+
 Per copiare i file collegarsi in ssh da terminale o tramite interfaccia grafica.
 
 
