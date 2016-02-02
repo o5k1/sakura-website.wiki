@@ -18,7 +18,7 @@ Di seguito le modifiche necessarie affinché nel server tutto funzioni come in l
 
 ### PM
 * Tutti i file .pm in My/ NON so se devono avere i permessi. Per sicurezza io li ho messi;
-* In My/Base.pm nella subroutines 'filena' il link al file menu.xml è da sostituire con il seguente: **../data/menu.xml**;
+* In My/Base.pm nella subroutines 'filename' il link al file menu.xml è da sostituire con il seguente: **../data/menu.xml**;
 * In My/Base.pm nella sub 'printHeadHtml' gli href di style e script vanno cambiati rispettivamente con: **../css/style.css** e **../js/script.js** anche quello della shorticon in **../images/favicon.png**;
 * In My/Base.pm nella sub 'checkSession' gli href vanno modificatiin **../accesso-negato.html** in entrambe le occorrenze;
 * IN My/Base.pm nella sub printStartHtmlPublic l'href di 'fixed info' va sostituito con **../dove-siamo.html**;
